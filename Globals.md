@@ -10,9 +10,19 @@ Gets and returns player or a set of players from `arg`. (also gets players from 
 ```lua
 print(GetPlayer("doge")[1]);
 ```
-outputs
+outputs:
 
 ![output](https://i.imgur.com/m6IJCAO.png)
+
+arguments that you can pass for `arg`:
+- "all"
+- "others"
+- "farthest"
+- "nearest"
+- "me"
+
+__more soon__
+
 ***
 ## GetCharacter
 ```lua
