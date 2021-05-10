@@ -15,7 +15,7 @@ return {
 
 Now that you've filled out the missing values throw your plugin in the plugins folder (see [usage and using](https://github.com/fatesc/fates-admin/wiki/_new#usage-and-using) if unsure) and see if it works.
 
-For plugin developers it is recommended you edit plugin-conf.json and then change `PluginDebug` to true.
+For plugin developers it is recommended you edit plugin-conf.json and then change `PluginDebug` to true. (also read [Extended](https://github.com/fatesc/fates-admin/wiki/Extended) and [Globals](https://github.com/fatesc/fates-admin/wiki/Globals))
 
 ## Example
 
