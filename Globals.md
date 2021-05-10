@@ -116,7 +116,7 @@ Adds `Connection` to the Connection table of the `Player`
 ***
 ## Notify
 ```lua
-Notify(Caller?: Player, Title: string, Message: string, Duration: number): void
+Notify(Caller: Player, Title: string, Message: string, Duration?: number): void
 ```
 ***
 ## Locate
