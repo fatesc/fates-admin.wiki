@@ -1,5 +1,4 @@
-# Extended Libs/Functions
-## **string**
+# **string**
 
 ## startsWith
 ```lua
@@ -29,7 +28,7 @@ print(string.trim(str)); -- "test"
 ```
 ***
 
-## **table**
+# **table**
 
 ## tbl_concat
 ```lua
