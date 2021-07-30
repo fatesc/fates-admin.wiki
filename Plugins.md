@@ -45,7 +45,7 @@ local FatesAdminPlugin = {
                 
                 Args, -- Command Args
                 
-                CEnv, -- Command Environment
+                CEnv -- Command Environment
             ) 
                 print("Command Ran!");
                 
