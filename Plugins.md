@@ -37,8 +37,8 @@ local FatesAdminPlugin = {
         {
             ["Name"] = "CommandName", -- set the command name
             ["Description"] = "Command Description", -- set the command description
-            ["Aliases"] = {"CommandAlias1", "CommandAlias2"}, -- set aliases or the command
-            ["Requirements"] = {}, -- requirements or the command (scroll down or more information)
+            ["Aliases"] = {"CommandAlias1", "CommandAlias2"}, -- set aliases for the command
+            ["Requirements"] = {}, -- requirements for the command (scroll down or more information)
             ["Func"] = function( --function for the command to run
 
                 Caller, -- Command caller
