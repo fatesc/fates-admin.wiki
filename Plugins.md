@@ -163,6 +163,10 @@ local LocalCharacter = GetCharacter();
 * GetHumanoid - Gets the Humanoid of the first arg (player) (LocalPlayers Humanoid if no args) 
 * GetCommandEnv - Gets the environment of the first arg (command) and returns it
 * ProtectInstance - Protects the instance from any Index/ChildAdded/DescendantAdded/FindFirstChild/GetChildren methods
+* ReplaceCharacter - Replaces your character (used in the 're' command)
+* ReplaceHumanoid - Replaces your humanoid which can be used for attach methods
+* GetCorrectToolWithHandle - Finds a tool with a handle and remove all scripts/cameras/sounds
+* DisableAnimate - Removes animation on your character
 ```lua
 local ProtectedBodyGyro = ProtectInstance(Instance.new("BodyGyro"));
 ProtectedBodyGyro.Parent = GetRoot();
@@ -202,3 +206,9 @@ local DoubleFiguresTable = map(Table, function(k, v) -- make the table double al
     return v * 2
 end)
 ```
+
+**Others**
+* Drawing - Exploits Drawing Library
+* decompile - decompiles a script (exploit must have luau decompiler)
+* getnilinstances - gets all the nil instances in the game
+* getinstances - gets all the instances in the game
