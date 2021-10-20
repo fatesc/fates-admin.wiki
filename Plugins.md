@@ -1,7 +1,9 @@
 So you may be wondering how to write plugins that extend the capability of Fate's admin? Well, it's fairly simple and easy to get started.
 
+# Before we start
+We recommend you read the [Lua 5.1](https://www.lua.org/manual/5.1/manual.html) documentation before developing your first plugin. 
+
 # Usage and using
-1. L
 It's extremely simple to load and use plugins. 
 To get started, locate your exploit's workspace folder.
 * go to fates-admin
