@@ -1,6 +1,7 @@
 So you may be wondering how to write plugins that extend the capability of Fate's admin? Well, it's fairly simple and easy to get started.
 
 # Usage and using
+1. L
 It's extremely simple to load and use plugins. 
 To get started, locate your exploit's workspace folder.
 * go to fates-admin
@@ -39,14 +40,7 @@ local FatesAdminPlugin = {
             ["Description"] = "Command Description", -- set the command description
             ["Aliases"] = {"CommandAlias1", "CommandAlias2"}, -- set aliases for the command
             ["Requirements"] = {}, -- requirements for the command (scroll down or more information)
-            ["Func"] = function( --function for the command to run
-
-                Caller, -- Command caller
-                
-                Args, -- Command Args
-                
-                CEnv -- Command Environment
-            ) 
+            ["Func"] = function(Caller, Args, CommandEnv) 
                 print("Command Ran!");
                 
                 return "Command has been loaded" -- return a string if you'd like to notify the user
