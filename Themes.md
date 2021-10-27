@@ -10,10 +10,18 @@ It should look like this
 ```
 If you want to make it easier to edit use https://jsonformatter.org/
 
-#### JSON Errors
-All JSON errors are reported in the developer console.
+### FAQ
 
-***
+* What does `RGB` mean?
+> If you use a [color picker](https://www.google.com/search?hl=en&q=rgb%20color%20picker) and `RGB` is `115, 104, 73` then in config.json it would be
+```
+R = 115
+G = 104
+B = 73
+```
 
-#### Share themes
-We have a channel in our discord to allow users to share themes.
+* JSON Errors
+> All JSON errors are reported in the developer console.
+
+* Can we share our themes?
+> We have a channel in our [discord server](https://discord.gg/uFPpTSnDCp) to allow users to share themes.
