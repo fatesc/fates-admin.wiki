@@ -1,4 +1,4 @@
-### How to edit
+# How to edit
 - Goto your workspace folder.
 - Find `fates-admin`.
 - Inside `fates-admin` there will be a file called UI.json
@@ -10,7 +10,7 @@ It should look like this
 ```
 If you want to make it easier to edit use https://jsonformatter.org/
 
-### FAQ
+## FAQ
 
 * What does `RGB` mean?
 > If you use a [color picker](https://www.google.com/search?hl=en&q=rgb%20color%20picker) and `RGB` is `115, 104, 73` then in config.json it would be
